@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Interest Calculator</title>
+</head>
+<body>
+     <h2>Simple Interest Calculator</h2>
+     <div id="finalResult">
+        <script>
+             // Variable Declaration
+             let principal = 1000;
+             let interestRate = 0.05;
+             const year = 2;  // Duration/period of the investment
+             // Calculate interest
+             const interest = principal * interestRate * year;
+             // To calculate total amount
+              const totalAmount = principal + interest
+              // Summary
+               const summary = `After ${year} years at an interest rate of ${interestRate * 100}%, the total 
+               will be #${totalAmount}. (Interest earned is #${interest})`;
+               document.getElementById("finalResult"). innerText=summary
+        </script>
+     </div>
+</body>
+</html>
